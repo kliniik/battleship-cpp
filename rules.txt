@@ -1,0 +1,38 @@
+BATTLESHIP - COMMANDER'S MANUAL
+
+[ MISSION OBJECTIVE ]
+Your goal is to find and destroy the entire enemy fleet before 
+they destroy yours. The game is played on a 10x10 radar grid.
+
+[ THE FLEET ]
+Each player commands a fleet of 10 ships:
+ * 1x Battleship (4 cells long)
+ * 2x Cruisers   (3 cells long)
+ * 3x Destroyers (2 cells long)
+ * 4x Submarines (1 cell long)
+
+Strict Naval Rule: Ships are highly explosive! They CANNOT touch 
+each other on the board, not even diagonally. There must always 
+be at least one cell of water between any two ships.
+
+[ RADAR SYMBOLS ]
+ .  : Unexplored waters
+ S  : Your Ship (hidden from the enemy)
+ O  : Miss (You fired here, but hit nothing)
+ x  : Hit! (You struck a part of an enemy ship)
+ X  : SUNK! (The entire ship has been destroyed)
+ -  : Excluded Zone (Thanks to the "No Touching" rule, the game 
+      automatically marks the water around a SUNK ship as safe. 
+      You cannot and do not need to shoot here!)
+
+[ HOW TO PLAY ]
+1. On your turn, the game will ask for target coordinates.
+2. Enter the column letter (A-J) and row number (1-10).
+   Example: B5 or h10.
+3. Use the information on your Enemy's Board to plan your next
+   move. If you see a Hit (x), keep shooting around it until the 
+   ship sinks (X)!
+4. The game ends when all 10 ships of one player are at the 
+   bottom of the ocean.
+
+Good luck, Commander!
